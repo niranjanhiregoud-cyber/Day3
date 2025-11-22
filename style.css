@@ -1,0 +1,15 @@
+  h1{
+            color:blue;
+            background-color:orange;
+            padding:10x
+        }
+        p{
+            background-color:green;
+            color:white;
+            padding:10px;
+            box-shadow:5px 5px 5px #888888;
+        }
+        body{
+            background-image: url("lan1.png");
+            background-attachment: fixed;
+        }

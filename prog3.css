@@ -1,0 +1,17 @@
+/* universal selector */
+*{
+    background-color:yellow ;
+}
+/* Element selector*/
+h1{
+    color:blue;
+    font-size:36px;
+    text-align:center;
+
+}
+.box{
+    height:100px;
+    width:100px;
+    border:1px solid black;
+    font-size: ;
+}
